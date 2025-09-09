@@ -1,0 +1,95 @@
+:root,
+[data-bs-theme="light"] {
+  --bs-primary: #E22B26;
+  --bs-primary-rgb: 226, 43, 38;
+}
+
+[data-bs-theme="dark"] {
+  --bs-primary: #E22B26;
+  --bs-primary-rgb: 226, 43, 38;
+}
+
+
+/* =========================
+   Ajustes gerais
+   ========================= */
+html, body {
+  height: 100%;
+}
+
+/* Compensa a navbar fixa sem usar px fixo */
+.conteudo-ajustado {
+  padding-top: calc(56px + 2rem);
+}
+@media (max-width: 991.98px) {
+  .conteudo-ajustado {
+    padding-top: calc(66px + 2rem);
+  }
+}
+
+.texto-secundario { color: #6c757d; }
+.pequeno { font-size: 0.875em; }
+.sombra-suave { box-shadow: 0 .5rem 1rem rgba(0,0,0,.15); }
+.borda-topo { border-top: 1px solid #dee2e6; }
+
+/* =========================
+   Vermelho Carreteiro
+   ========================= */
+
+/* Variáveis Bootstrap sobrescritas */
+:root {
+  --bs-primary: #E22B26;        /* vermelho principal */
+  --bs-primary-rgb: 226, 43, 38;
+}
+
+/* Texto primary */
+.text-primary {
+  color: var(--bs-primary) !important;
+}
+
+/* Fundo primary */
+.bg-primary {
+  background-color: var(--bs-primary) !important;
+}
+
+/* Borda primary */
+.border-primary {
+  border-color: var(--bs-primary) !important;
+}
+
+/* Botão primary */
+.btn-primary {
+  background-color: var(--bs-primary) !important;
+  border-color: #B71C1C !important;
+  color: #fff !important;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #C62828 !important;
+  border-color: #7f0000 !important;
+  color: #fff !important;
+}
+
+/* Botão outline primary */
+.btn-outline-primary {
+  color: var(--bs-primary) !important;
+  border-color: var(--bs-primary) !important;
+  background-color: transparent !important;
+}
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: var(--bs-primary) !important;
+  color: #fff !important;
+  border-color: #7f0000 !important;
+}
+
+:root,
+[data-bs-theme="light"] {
+  --bs-primary: #E22B26 !important;
+  --bs-primary-rgb: 226, 43, 38 !important;
+}
+
+[data-bs-theme="dark"] {
+  --bs-primary: #E22B26 !important;
+  --bs-primary-rgb: 226, 43, 38 !important;
+}
